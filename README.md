@@ -30,3 +30,8 @@ Launches the test runner in the interactive watch mode.
 name:Ajay gajula
 Email: ajay.gajula@everest.engineering
   
+
+# Combined UI (react-assignment-combined)
+A new restyled app that shows all three exercises (Fibonacci, memo todo list, completed/incomplete todos) on one page with tab navigation. The three original apps are unchanged.
+- `cd react-assignment-combined && npm install`
+- `npm start` to run, `npm test` to run the tests.
